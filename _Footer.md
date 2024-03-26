@@ -1,1 +1,1 @@
-Stay Hidden Wiki 
+Stay Hidden - Andy Lee, Liz O'Connor, Cayden Jessen, Yingting Sun
