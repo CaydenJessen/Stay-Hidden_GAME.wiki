@@ -3,8 +3,13 @@
 
 
 ## Contents ##
-- Overview
-- Art Style 
-- Tech Guide
-- Gameplay
-- Mechanics
+- [[Overview]]
+- [[Story]]
+- [[Game Design]]
+- [[Gameplay/Mechanics]]
+- [[Level Design]]
+- [[Art Style]]
+- [[Colour Palette]]
+- [[Animating Sprites]]
+- [[Tech Guide]]
+- [[Naming Standards]]
