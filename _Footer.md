@@ -16,3 +16,8 @@ Done by Andy Lee.
 
 ### Sprite Sheet ###
 ![Player Walk Sprite Sheet](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/752a32e5-b9e2-49a9-96c1-c2a476b7ceca/dh7curd-07e53276-1984-40a6-a63a-1bc40da7ac88.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzc1MmEzMmU1LWI5ZTItNDlhOS05NmMxLWMyYTQ3NmI3Y2VjYVwvZGg3Y3VyZC0wN2U1MzI3Ni0xOTg0LTQwYTYtYTYzYS0xYmM0MGRhN2FjODgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.tOMnAmo-4srsSTEAN635gJQBeVr4btbGlW2D-iyD7Vo)
+
+
+
+# NPC Animations #
+There are 7 NPCs and each of them have 2 animations for idle and walking.
