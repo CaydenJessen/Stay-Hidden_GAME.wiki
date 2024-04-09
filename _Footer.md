@@ -28,3 +28,52 @@ Done by Yingting Sun.
 
 # NPC Animations #
 There are 7 NPCs and each of them have 2 animations for idle and walking.
+
+## Butler Animation ##
+Done by .
+### GIFs ###
+
+
+### Sprite Sheets ###
+
+## Maid Animation ##
+Done by .
+### GIFs ###
+
+
+### Sprite Sheets ###
+
+## Mama Animation ##
+Done by .
+### GIFs ###
+
+
+### Sprite Sheets ###
+
+## Papa Animation ##
+Done by .
+### GIFs ###
+
+
+### Sprite Sheets ###
+
+## Grandma Animation ##
+Done by .
+### GIFs ###
+
+
+### Sprite Sheets ###
+
+## Michael Animation ##
+Done by .
+### GIFs ###
+
+
+### Sprite Sheets ###
+
+## Maddie Animation ##
+Done by .
+### GIFs ###
+
+
+### Sprite Sheets ###
