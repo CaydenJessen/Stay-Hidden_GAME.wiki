@@ -86,6 +86,7 @@ Done by Liz O'Connor
 Done by .
 ### GIFs ###
 
+![BevwalkDesign](https://github.com/CaydenJessen/Stay-Hidden_GAME/assets/163611723/1327efec-9777-4fe2-ad1a-286deda2c33e)
 
 ### Sprite Sheets ###
 ![Bev_Idle_Walk_Animation-Sheet](https://github.com/CaydenJessen/Stay-Hidden_GAME/assets/163611723/31234d2f-a7b6-4052-86cd-dd1663c08444)
