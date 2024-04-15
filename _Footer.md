@@ -76,7 +76,7 @@ Done by .
 ![Papa Walk Sprite Sheet](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/752a32e5-b9e2-49a9-96c1-c2a476b7ceca/dh7ctzi-128ce2c4-46a0-4250-86bc-0ef24e5943fb.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzc1MmEzMmU1LWI5ZTItNDlhOS05NmMxLWMyYTQ3NmI3Y2VjYVwvZGg3Y3R6aS0xMjhjZTJjNC00NmEwLTQyNTAtODZiYy0wZWYyNGU1OTQzZmIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.UQSuyDqgngiDbCaU7YsltSVAeJwHcd1T1uDL5DPE3Uc)
 
 ## Grandma Animation ##
-Done by .
+Done by Liz O'Connor
 ### GIFs ###
 
 
@@ -88,6 +88,7 @@ Done by .
 
 
 ### Sprite Sheets ###
+![Bev_Idle_Walk_Animation-Sheet](https://github.com/CaydenJessen/Stay-Hidden_GAME/assets/163611723/31234d2f-a7b6-4052-86cd-dd1663c08444)
 
 ## Maddie Animation ##
 Done by .
