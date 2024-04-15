@@ -85,6 +85,7 @@ Done by Liz O'Connor
 ## Michael Animation ##
 Done by .
 ### GIFs ###
+![BevwalkDesign](https://github.com/CaydenJessen/Stay-Hidden_GAME/assets/163611723/aebb0d48-7574-4bba-a19d-d617f75e390f)
 
 ![BevwalkDesign](https://github.com/CaydenJessen/Stay-Hidden_GAME/assets/163611723/1327efec-9777-4fe2-ad1a-286deda2c33e)
 
