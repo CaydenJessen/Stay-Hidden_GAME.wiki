@@ -9,7 +9,6 @@
 - [[Gameplay/Mechanics]]
 - [[Level Design]]
 - [[Art Style]]
-- [[Colour Palette]]
 - [[Animating Sprites]]
 - [[Tech Guide]]
 - [[Naming Standards]]
