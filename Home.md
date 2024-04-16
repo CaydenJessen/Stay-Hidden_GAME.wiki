@@ -4,7 +4,7 @@
 
 ## Contents ##
 
-- [[Overview and Story]]
+- [[Story]]
 - [[Game Design]]
 - [[Gameplay/Mechanics]]
 - [[Level Design]]
