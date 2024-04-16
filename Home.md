@@ -4,10 +4,15 @@
 
 ## Contents ##
 
-- [[Overview and Story]]
+- [[Animating Sprites]]
+- [[Art Style]]
 - [[Game Design]]
 - [[Gameplay/Mechanics]]
-- [[Art Style]]
-- [[Animating Sprites]]
-- [[Tech Guide]]
 - [[Naming Standards]]
+- [[Overview and Story]]
+- [[Tech Guide]]
+
+
+
+
+
