@@ -5,7 +5,7 @@
 
 
 ## Contents ##
-- [[1. Overview and Story]]
+- [[1. Story]]
 - [[2. Game Design]]
 - [[3. Gameplay/Mechanics]]
 - [[4. Art Style]]
