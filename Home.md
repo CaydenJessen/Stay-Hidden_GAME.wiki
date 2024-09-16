@@ -15,6 +15,8 @@
 - [[6. Tech Guide]]
 - [[7. Naming Standards]]
 - [[8. Post Mortem Semester 1]]
+- [[9. Audio]]
+
 
 
 
