@@ -10,12 +10,14 @@
 - [[1. Story]]
 - [[2. Game Design]]
 - [[3. Gameplay/Mechanics]]
-- [[4. Art Style]]
-- [[5. Animation]]
-- [[6. Tech Guide]]
-- [[7. Naming Standards]]
-- [[8. Audio]]
-- [[9. Post Mortem Semester 1]]
+- [[4. Level Design]]
+- [[5. Art Style]]
+- [[6. Animation]]
+- [[7. Tech Guide]]
+- [[8. Naming Standards]]
+- [[9. Audio]]
+- [[10. Post Mortem Semester 1]]
+
 
 
 
