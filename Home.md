@@ -7,15 +7,15 @@
 
 
 ## Contents ##
-- [[1. Story]]
-- [[2. Game Design]]
-- [[3. Gameplay/Mechanics]]
-- [[4. Level Design]]
-- [[5. Art Style]]
-- [[6. Animation]]
-- [[7. Tech Guide]]
-- [[8. Naming Standards]]
-- [[9. Audio]]
+- [[01. Story]]
+- [[02. Game Design]]
+- [[03. Gameplay/Mechanics]]
+- [[04. Level Design]]
+- [[05. Art Style]]
+- [[06. Animation]]
+- [[07. Tech Guide]]
+- [[08. Naming Standards]]
+- [[09. Audio]]
 - [[10. Post Mortem Semester 1]]
 
 
