@@ -1,3 +1,3 @@
 ***
-• Stay Hidden • Producer/Test Lead-Andy Lee • Design Lead-Liz O'Connor • Art Lead-Yingting Sun • Tech Lead-Cayden Jessen •
+• Stay Hidden • Producer/Marketing Lead- Liz O'Connor • Design Lead-Andy Lee• Art Lead-Yingting Sun • Tech Lead/Test Lead-Cayden Jessen •
 ***
